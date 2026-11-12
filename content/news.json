@@ -26,6 +26,14 @@
   },
   {
     "date": "2026",
+    "kind": "Journal",
+    "title": "New in IEEE Journal of Biomedical and Health Informatics",
+    "body": "Self-supervised pre-training for non-invasive fetal ECG from limited open-access data: a cross-dataset QRS-transfer benchmark.",
+    "link": "https://doi.org/10.1109/JBHI.2026.3750017",
+    "linkLabel": "Read the paper"
+  },
+  {
+    "date": "2026",
     "kind": "Shinkai-Labs",
     "title": "ACNRICS, a noise reduction and communication system for the School of Artillery, Nashik",
     "body": "Shinkai-Labs is developing ACNRICS, the Artillery Crew Noise Reduction and Intelligent Communication System, for the School of Artillery, Devlali, Nashik."

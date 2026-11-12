@@ -14,7 +14,7 @@ export type Pub = {
   details: string;      // volume, number, pages, place
   doi?: string;
   arxiv?: string;
-  note?: string;        // "abstract" | "preprint"
+  note?: string;        // "abstract" | "preprint" | "early access"
   topics: string[];
   raw: string;
 };
