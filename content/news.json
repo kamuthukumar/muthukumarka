@@ -28,6 +28,14 @@
     "date": "2026",
     "kind": "Journal",
     "title": "New in IEEE Journal of Biomedical and Health Informatics",
+    "body": "Attention-enhanced deep learning with Wasserstein-based quality assessment for non-invasive fetal ECG extraction.",
+    "link": "https://doi.org/10.1109/JBHI.2026.3757873",
+    "linkLabel": "Read the paper"
+  },
+  {
+    "date": "2026",
+    "kind": "Journal",
+    "title": "New in IEEE Journal of Biomedical and Health Informatics",
     "body": "Self-supervised pre-training for non-invasive fetal ECG from limited open-access data: a cross-dataset QRS-transfer benchmark.",
     "link": "https://doi.org/10.1109/JBHI.2026.3750017",
     "linkLabel": "Read the paper"
