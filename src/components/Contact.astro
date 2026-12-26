@@ -10,7 +10,11 @@ const rows = [
   { k: "ORCID", v: L.orcid && L.orcid.replace("https://orcid.org/", ""), href: L.orcid, todo: "orcid" },
   { k: "Scopus", v: L.scopus && "Author ID 57224309244", href: L.scopus, todo: "scopus" },
   { k: "Google Scholar", v: L.scholar && "Profile and citations", href: L.scholar, todo: "scholar" },
-  { k: "IEEE", v: L.ieee, href: L.ieee, todo: "ieee" },
+  { k: "IEEE Xplore", v: L.ieee && "Author profile", href: L.ieee, todo: "ieee" },
+  { k: "ResearchGate", v: L.researchgate && "Profile and publications", href: L.researchgate, todo: "researchgate" },
+  { k: "researchmap", v: L.researchmap && L.researchmap.replace(/^https?:\/\//, ""), href: L.researchmap, todo: "researchmap" },
+  { k: "SciProfiles", v: L.sciprofiles && "Profile 2187097", href: L.sciprofiles, todo: "sciprofiles" },
+  { k: "alphaXiv", v: L.alphaxiv && "@muthukumar-k-a", href: L.alphaxiv, todo: "alphaxiv" },
   { k: "Shinkai-Labs", v: L.shinkai && "shinkai-labs.com", href: L.shinkai, todo: "shinkai" },
 ].filter((r) => r.v || site.showTodos);
 ---

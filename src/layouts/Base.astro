@@ -7,7 +7,7 @@ import bodyFont from "@fontsource/hanken-grotesk/files/hanken-grotesk-latin-400-
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const url = new URL(import.meta.env.BASE_URL, Astro.site).href;
 const ogImage = new URL(`${base}/assets/photo.jpg`, Astro.site).href;
-const sameAs = [site.links.github, site.links.linkedin, site.links.orcid, site.links.scopus, site.links.scholar, site.links.ieee].filter(Boolean);
+const sameAs = [site.links.github, site.links.linkedin, site.links.orcid, site.links.scopus, site.links.scholar, site.links.ieee, site.links.researchgate, site.links.researchmap, site.links.sciprofiles, site.links.alphaxiv].filter(Boolean);
 
 const person = {
   "@context": "https://schema.org",
