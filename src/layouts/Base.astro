@@ -21,7 +21,7 @@ const person = {
   url,
   image: ogImage,
   email: `mailto:${site.links.email}`,
-  knowsLanguage: site.languages,
+  knowsLanguage: site.languages.map((l) => l.replace(/ \(.*\)$/, "")),
   affiliation: [
     { "@type": "CollegeOrUniversity", name: "SSN College of Engineering", parentOrganization: { "@type": "CollegeOrUniversity", name: "Anna University" } },
     { "@type": "Organization", name: "Shinkai-Labs Pvt. Ltd.", ...(site.links.shinkai ? { url: site.links.shinkai } : {}) },
