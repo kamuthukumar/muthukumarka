@@ -26,6 +26,12 @@
   },
   {
     "date": "2026",
+    "kind": "Award",
+    "title": "Best Paper Award at ICETCI 2026, Hyderabad",
+    "body": "GWO-TriLL, which speeds up linked list search with grey wolf optimization and tridirectional traversal, won the Best Paper Award at the 6th International Conference on Emerging Techniques in Computational Intelligence."
+  },
+  {
+    "date": "2026",
     "kind": "Journal",
     "title": "New in IEEE Journal of Biomedical and Health Informatics",
     "body": "Attention-enhanced deep learning with Wasserstein-based quality assessment for non-invasive fetal ECG extraction.",

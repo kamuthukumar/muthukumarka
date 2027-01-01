@@ -133,6 +133,11 @@
   ],
   "awards": [
     {
+      "year": "2026",
+      "name": "Best Paper Award",
+      "detail": "6th International Conference on Emerging Techniques in Computational Intelligence (ICETCI), Hyderabad, for GWO-TriLL: Accelerating linked list search via grey wolf optimization and tridirectional traversal"
+    },
+    {
       "year": "2021",
       "name": "ICM English Session Encouragement Award",
       "detail": "IEICE Conference, Japan"
